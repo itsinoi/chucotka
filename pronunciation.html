@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Произношение — Чукотский язык</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .page-intro { margin-bottom: 30px; }
+    .sound-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .sound-card {
+      background: #fff;
+      border: 1px solid #d7e5e5;
+      border-radius: 18px;
+      padding: 22px;
+      min-width: 0;
+    }
+    .sound-letter {
+      font-size: 34px;
+      font-weight: 800;
+      color: #1d5362;
+      margin-bottom: 10px;
+    }
+    .sound-card h3 { font-size: 19px; margin-bottom: 10px; }
+    .sound-card p { color: #60737c; font-size: 14px; margin: 0; }
+    .audio-card {
+      margin-top: 22px;
+      padding: 24px;
+      background: #eaf4f5;
+      border: 1px solid #d7e5e5;
+      border-radius: 18px;
+    }
+    .audio-card h3 { margin-bottom: 8px; }
+    .audio-player {
+      display: block;
+      width: 100%;
+      margin: 20px 0 12px;
+    }
+    .audio-caption { color: #60737c; font-size: 13px; line-height: 1.6; }
+    @media (max-width: 650px) {
+      .sound-grid { grid-template-columns: 1fr; }
+      .sound-card, .audio-card { padding: 19px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        ЧУКОТСКИЙ ЯЗЫК
+        <small>Язык и культура Чукотки</small>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="words.html">Слова</a>
+        <a href="pronunciation.html" aria-current="page">Произношение</a>
+        <a href="speech.html">Речь и общение</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">Звучание языка</div>
+      <h1>Произношение</h1>
+      <p class="lead">
+        Чукотский язык обладает необычными для русского языка звуками. Познакомься с особенностями
+        их произношения и послушай пример настоящей чукотской речи.
+      </p>
+    </section>
+
+    <section class="section">
+      <div class="content-card">
+        <div class="eyebrow">Фонетика</div>
+        <h2>Характерные звуки</h2>
+        <p class="section-intro">
+          Некоторые звуки чукотского языка отличаются от привычных звуков русского языка.
+          Ниже представлены отдельные особенности чукотского произношения.
+        </p>
+        <div class="sound-grid">
+          <article class="sound-card">
+            <div class="sound-letter">Ӄ ӄ</div>
+            <h3>Увулярный согласный</h3>
+            <p>Взрывной согласный, который образуется глубоко в полости рта при участии задней части языка.</p>
+          </article>
+          <article class="sound-card">
+            <div class="sound-letter">Ԓ ԓ</div>
+            <h3>Боковой согласный</h3>
+            <p>Особый боковой звук, который отличается от привычного русского согласного «л».</p>
+          </article>
+          <article class="sound-card">
+            <div class="sound-letter">Ӈ ӈ</div>
+            <h3>Носовой согласный</h3>
+            <p>Задненёбный носовой звук, напоминающий окончание английского слова sing.</p>
+          </article>
+          <article class="sound-card">
+            <div class="sound-letter">ʔ</div>
+            <h3>Гортанная смычка</h3>
+            <p>Краткое смыкание голосовых связок, которое является особенностью чукотского произношения.</p>
+          </article>
+          <article class="sound-card">
+            <div class="sound-letter">W</div>
+            <h3>Звук [w]</h3>
+            <p>Согласный звук, близкий к английскому звуку [w].</p>
+          </article>
+          <article class="sound-card">
+            <div class="sound-letter">ɣ</div>
+            <h3>Звонкий щелевой согласный</h3>
+            <p>Звук, который образуется при прохождении воздуха через сужение в задней части рта.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="content-card">
+        <div class="eyebrow">Аудиоматериалы</div>
+        <h2>Послушай чукотскую речь</h2>
+        <p class="section-intro">
+          Прослушай аудиозапись на чукотском языке. Обрати внимание на звучание речи,
+          интонацию и особенности произношения.
+        </p>
+        <div class="audio-card">
+          <h3>Чукотский язык</h3>
+          <p>Words of Life — The Two Ways</p>
+          <audio class="audio-player" controls preload="metadata">
+            <source src="audio/chukchi-sample.mp3/чаучу/чаучу%20Words%20of%20Life%2024781/чаучу%20Words%20of%20Life%20002%20The%20Two%20Ways%2024781.mp3" type="audio/mpeg">
+            Твой браузер не поддерживает воспроизведение аудио.
+          </audio>
+          <p class="audio-caption">
+            Аудиозапись на чукотском языке. Источник: Global Recordings Network.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="content-card">
+        <div class="eyebrow">Продолжение изучения</div>
+        <h2>Изучай новые слова</h2>
+        <p>В отдельном разделе собраны 15 примеров чукотских слов с переводом на русский язык.</p>
+        <div class="link-row">
+          <a href="words.html" class="button">Перейти к словам</a>
+          <a href="speech.html" class="button secondary">Речь и общение</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Чукотский язык — язык и культура народов Чукотки</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
